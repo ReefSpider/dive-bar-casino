@@ -1,0 +1,15 @@
+{
+  "name": "Dive Bar Casino",
+  "short_name": "Dive Bar Casino",
+  "description": "Be the pit boss. Set the odds, set the prices, watch the room, and build a dive bar into a casino.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#120d33",
+  "theme_color": "#100c30",
+  "categories": ["games"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
